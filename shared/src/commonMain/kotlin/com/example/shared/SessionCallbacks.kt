@@ -7,7 +7,7 @@ import dev.zacsweers.metro.Inject
 import dev.zacsweers.metro.SingleIn
 
 // Simulates SessionCallbacks in our real project:
-// @ContributesBinding in the shared module (where SKIE runs), WITHOUT generateContributionProviders
+// @ContributesBinding in the shared module, WITHOUT generateContributionProviders
 
 interface Callbacks {
     fun onLogout()

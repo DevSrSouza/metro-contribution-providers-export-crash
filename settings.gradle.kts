@@ -13,6 +13,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "skie-metro-repro"
+rootProject.name = "metro-contribution-providers-export-crash"
 include(":lib")
 include(":shared")
