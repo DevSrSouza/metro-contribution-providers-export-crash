@@ -56,5 +56,5 @@ Without the flag, Metro generates **nested** contribution interfaces (e.g., `Gre
 ## Versions
 
 - Kotlin: 2.3.20
-- Metro: 0.13.2
+- Metro: 1.0.0-RC1
 - Gradle: 9.4.1
